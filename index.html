@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>
+        食品期限管理
+    </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <h1>食品期限管理</h1>
+    <h2>食品を追加</h2>
+    <form id="foodForm">
+        <label>
+            食品名：
+            <input type="text" id="foodName" required>
+        </label>
+        <br></br>
+        <label>
+            賞味期限:
+            <input type="date" id="expiryDate" required>
+        </label>
+        <br></br>
+        <button type="submit">追加</button>
+    </form>
+
+    <!-- 並び替え--->
+    <select id="sortType">
+        <option value="id">登録順</option>
+        <option value="date">期限順</option>
+    </select>
+
+    <h2>一覧</h2>
+    <ul id="foodList"></ul>
+    <script src="script.js">
+
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</body>
+</html>
