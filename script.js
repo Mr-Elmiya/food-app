@@ -97,7 +97,7 @@ function displayFoods() {
     deleteBtn.addEventListener("click" , function(){
             /*foods.splice(index, 1);*/ //削除
             const newFoods = foods.filter(f => f.id !== food.id)
-            localStorage.setItem("foods" , JSON.stringify(newfoods));
+            localStorage.setItem("foods" , JSON.stringify(newFoods));
             displayFoods();//再表示
     });
     deleteBtn.style.marginLeft = "10px";
